@@ -43,6 +43,7 @@ Main flow:
 3. User enters password
 4. System checks if such user exists
 5. User is successfully logged in and have access to the main functions of the application
+
 Postconditions: user can successfully use all functionality of the app
 ## Viewing personal accounts
 Actor: user
@@ -51,6 +52,7 @@ Main flow:
 1. User selects "Accounts" button
 2. User chooses a particular account
 3. User clicks on a chosen account and see a detailed information about that account
+
 Postconditions: user has seen information he needed
 ## Currency Exchange
 Actor: user
@@ -60,6 +62,7 @@ Main flow:
 2. User selects currencies
 3. System makes a request for currency exchange
 4. User sees the target value
+
 Postconditions: user successfully exchanges currency
 ## Mapping
 Actor: user
@@ -69,4 +72,5 @@ Main flow:
 2. User agree to use his location
 3. System find the nearest bank branch locations for the user
 4. User sees nearest bank branch locations for him
+
 Postconditions: user has found an appropriate bank location
