@@ -19,3 +19,5 @@ This project is a Swift-based mobile banking application designed to provide cli
 4. Branch Locator:
      - Map Display: The app includes a map feature that displays all branch locations.
      - Nearest Branch Search: Users can search for the nearest branch based on their current location, making it easy to find the closest branch for their needs.
+### GitHub Pages
+[GitHub pages](https://fpmi-tp2024.github.io/tpmp-lab10-bank/)
