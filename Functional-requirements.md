@@ -32,6 +32,7 @@
      - Users must be able to select an account from the list to view detailed information about that account.
 
 # Use Case Diagram
+![use-case](https://github.com/fpmi-tp2024/tpmp-lab10-bank/assets/147317867/4691327e-4b8c-4418-9b31-b72e358a076a)
 
 # Text scenarios
 ## Log in
